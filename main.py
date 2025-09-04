@@ -1,2 +1,2 @@
 while True:
-    print(eval(input("Введите выражение: ")));
+    print(eval(input("Введите выражение опять без проверки  : ")));
